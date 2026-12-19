@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An interactive pixelated color cube with customizable palettes and rotation controls.">
+  <meta name="theme-color" content="#18181c">
+  <title>color cube.</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>color cube<span>.</span></h1>
+      <fieldset class="theme-switch">
+        <legend class="sr-only">interface theme</legend>
+        <div class="segmented" id="themes">
+          <button type="button" data-theme-choice="light" aria-pressed="false">light</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="true">dark</button>
+          <button type="button" data-theme-choice="bubblegum" aria-pressed="false">bubblegum</button>
+        </div>
+      </fieldset>
+    </header>
+    <main class="workstation">
+      <section class="workspace" aria-label="cube workspace">
+        <div class="showcase-toolbar" id="showcase-toolbar" hidden>
+          <span>banner preview · 4:1</span>
+          <button class="btn utility" id="exit-showcase" type="button">exit showcase</button>
+        </div>
+        <div class="viewport" id="viewport">
+          <div class="viewport-top">
+            <span class="mode-indicator" id="mode-indicator"><span class="indicator-dot" aria-hidden="true"></span><span id="mode-text">auto rotation</span></span>
+            <button class="btn utility" id="showcase" type="button" aria-pressed="false">showcase</button>
+          </div>
+          <div class="canvas-host" id="canvas-host"></div>
+          <p class="render-error" id="render-error" hidden>the 3d cube couldn't start. try a browser with webgl enabled.</p>
+        </div>
+        <p class="showcase-instructions" id="showcase-instructions" hidden>record the frame only · 1280 × 320 px recommended · esc to exit</p>
+        <section class="keyboard-guide" aria-label="keyboard shortcuts">
+          <div class="shortcut arrows"><span class="key-pair"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span><span>rotate</span></div>
+          <div class="shortcut"><kbd>space</kbd><span>pause</span></div>
+          <div class="shortcut"><kbd>m</kbd><span>mode</span></div>
+          <div class="shortcut"><kbd>r</kbd><span>reset</span></div>
+          <div class="shortcut"><kbd>p</kbd><span>shuffle</span></div>
+          <div class="shortcut"><kbd>t</kbd><span>theme</span></div>
+          <div class="shortcut"><kbd>f</kbd><span>showcase</span></div>
+        </section>
+      </section>
+      <aside class="controls" aria-label="cube controls">
+        <section class="control-section" aria-labelledby="palette-heading">
+          <h2 id="palette-heading">color palettes</h2>
+          <label class="sr-only" for="palette-select">choose a color palette</label>
+          <select id="palette-select"></select>
+          <div class="swatches" id="swatches" aria-label="selected palette colors"></div>
+          <button class="btn primary" id="shuffle" type="button">color shuffle</button>
+          <details id="custom-details">
+            <summary class="btn secondary">custom mix <span class="expand-indicator" aria-hidden="true"></span></summary>
+            <div class="custom-editor">
+              <div class="face-colors" id="face-colors"></div>
+              <button class="btn utility" id="restore-palette" type="button">restore palette</button>
+            </div>
+          </details>
+        </section>
+        <section class="control-section rotation" aria-labelledby="rotation-heading">
+          <h2 id="rotation-heading">rotation</h2>
+          <fieldset>
+            <legend class="sr-only">rotation mode</legend>
+            <div class="segmented full">
+              <button type="button" id="auto" aria-pressed="true">auto</button>
+              <button type="button" id="manual" aria-pressed="false">manual</button>
+            </div>
+          </fieldset>
+          <div id="speed-controls">
+            <div class="speed-label"><label for="speed">speed</label><output for="speed" id="speed-value">65%</output></div>
+            <input id="speed" type="range" min="10" max="100" step="5" value="65">
+            <div class="range-label"><span>slow</span><span>fast</span></div>
+          </div>
+          <p class="manual-hint" id="manual-hint" hidden>drag the cube or use the arrow keys.</p>
+          <div class="rotation-actions">
+            <button class="btn utility" id="pause" type="button" aria-pressed="false">pause</button>
+            <button class="btn utility" id="reset" type="button">reset view</button>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <footer class="footer">
+      <span>made by <a href="https://github.com/vanessa-ayer" target="_blank" rel="noopener noreferrer">vanessa ayer</a></span>
+      <div class="footer-actions">
+        <a id="source-link" href="./script.js" target="_blank" rel="noopener noreferrer">source</a>
+      </div>
+    </footer>
+  </div>
+  <div id="sr-status" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript>enable javascript to explore color cube.</noscript>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
