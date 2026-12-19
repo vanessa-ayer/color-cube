@@ -4,6 +4,13 @@ An interactive, pixelated 3D cube for exploring colors and motion — and creati
 
 Choose a palette, customize all six faces, and watch the cube tumble through a repeating three-axis rotation. Showcase mode provides a clean banner-sized recording frame.
 
+[**Explore the live application**](https://vanessa-ayer.github.io/color-cube/)
+
+![HTML](https://img.shields.io/badge/HTML-222222?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-222222?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white)
+
 ## Run locally
 
 Unzip the project and open the `color-cube` folder in VS Code. You can use the Live Server extension, or start a local server from the VS Code terminal:
