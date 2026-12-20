@@ -96,8 +96,13 @@ Create a repository called `color-cube`, then upload the **contents** of this fo
 - Pixelify Sans and DM Mono, SIL Open Font License; license texts included under `assets`.
 - Original palette combinations with playful pop-culture-inspired names; no affiliation or endorsement is implied.
 
-Project code is supplied for Vanessa's use. Choose a project license before inviting others to reuse it; no project-wide open-source license has been selected yet.
+## license
 
+Visitors are welcome to use the live application to create and share their own animated profile banners.
+
+No open-source license is granted for the original application code. All rights are reserved to the extent permitted by applicable law.
+
+Third-party libraries and fonts retain their respective licenses.
 
 ## ideas for future releases
 
