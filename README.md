@@ -106,7 +106,7 @@ Third-party libraries and fonts retain their respective licenses.
 
 ## ideas for future releases
 
-- Original pixelated objects beyond the cube (a voxel globe, desktop clock, or tiny abstract sculpture).
+- Original pixelated objects beyond the cube (a globe, clock, or star).
 - More palette collections and new motion styles.
 - Additional banner aspect ratios and background options.
 - Direct GIF export and loop-length controls.
