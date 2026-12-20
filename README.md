@@ -1,6 +1,6 @@
 # color cube.
 
-![color cube. preview](./preview.gif)
+![color cube. preview](./preview-v2.gif)
 
 A playful, pixelated 3D playground for exploring color and motion.
 
